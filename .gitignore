@@ -60,6 +60,7 @@ ehthumbs.db
 Thumbs.db
 
 # Application specific sensitive files
+application.properties
 application-prod.properties
 application-local.properties
 *.env
