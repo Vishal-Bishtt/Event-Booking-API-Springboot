@@ -1,4 +1,5 @@
 package com.event_booking.Event_Booking_API.config;
 
-public class jpaConfig {
+public class JpaConfig {
+
 }
